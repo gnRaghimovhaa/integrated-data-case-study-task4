@@ -1,4 +1,4 @@
-# Analitik Hesabat
+# Hesabat
 
 Bu layihədə 100 internship müraciət məlumatı analiz edilmişdir.
 
